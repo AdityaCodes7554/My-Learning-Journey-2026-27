@@ -101,11 +101,9 @@ with tab2:
         age = st.number_input("Student Age")
         submit1 = st.form_submit_button("Submit")
 
-
-    if st.button("Show Name"):
-        st.write("Name:", name)
-    if st.button("Show Age"):
-        st.write("Age:", age)
+        if submit1:
+            st.write("Name", name)
+            st.write("Age", age)
 
 
 
@@ -138,47 +136,7 @@ with tab3:
             st.write("Maths : ", maths_marks)
 
 
-        avg = (science_marks + maths_marks) / 2
-        st.write("Average Marks : ", avg)
-        st.divider()
-        # science_marks = st.number_input(
-        #     "Enter your marks",
-        #     min_value = (0),
-        #     max_value = (100)
-        # )
-        # st.write("Science Marks:", science_marks)
-
-
-        # maths_marks = st.number_input(
-        #     "Enter your marks",
-        #     min_value = (0),
-        #     max_value = (100)
-        # )
-        # st.write("Maths Marks:", maths_marks)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    # submitted = st.form_submit_button("Submit")
-
-    # if submitted:
-    #     st.write("Form submitted!")
+            avg = (science_marks + maths_marks) / 2
+            st.write("Average Marks : ", avg)
+            st.divider()
+        
